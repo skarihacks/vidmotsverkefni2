@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="TOP_CENTER" spacing="14.0" styleClass="root-pane"
+      xmlns="http://javafx.com/javafx/17"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="hi.verkefni.vidmot.LudoController">
+    <padding>
+        <Insets top="18" right="18" bottom="18" left="18"/>
+    </padding>
+
+    <Label text="Simple Ludo" styleClass="title-label"/>
+
+    <GridPane fx:id="boardGrid" hgap="8.0" vgap="8.0" styleClass="board-grid"/>
+
+    <HBox alignment="CENTER" spacing="10.0">
+        <Button fx:id="rollButton" mnemonicParsing="false" onAction="#onKastaTeningi"
+                text="Roll die" styleClass="primary-button"/>
+        <Button fx:id="newGameButton" mnemonicParsing="false" onAction="#onNyrLeikur"
+                text="New game" styleClass="secondary-button"/>
+    </HBox>
+
+    <HBox alignment="CENTER" spacing="20.0">
+        <Label fx:id="turnLabel" text="Turn:" styleClass="info-label"/>
+        <Label fx:id="diceValueLabel" text="Die: 1" styleClass="info-label"/>
+    </HBox>
+
+    <Label fx:id="statusLabel" text="Status" styleClass="status-label" wrapText="true" maxWidth="580"/>
+</VBox>

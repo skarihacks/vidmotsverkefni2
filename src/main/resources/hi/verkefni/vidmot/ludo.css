@@ -1,0 +1,110 @@
+.root-pane {
+    -fx-background-color: linear-gradient(to bottom, #f8fbf8 0%, #e6f2ed 100%);
+}
+
+.title-label {
+    -fx-font-family: "Avenir Next";
+    -fx-font-size: 32px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #123332;
+}
+
+.board-grid {
+    -fx-padding: 16px;
+    -fx-background-color: rgba(255, 255, 255, 0.72);
+    -fx-background-radius: 20px;
+    -fx-border-color: #6a8f87;
+    -fx-border-width: 2px;
+    -fx-border-radius: 20px;
+}
+
+.board-cell {
+    -fx-pref-width: 82px;
+    -fx-pref-height: 82px;
+    -fx-min-width: 82px;
+    -fx-min-height: 82px;
+    -fx-max-width: 82px;
+    -fx-max-height: 82px;
+    -fx-background-color: #edf3f1;
+    -fx-background-radius: 14px;
+    -fx-border-color: #c8d7d3;
+    -fx-border-width: 1px;
+    -fx-border-radius: 14px;
+}
+
+.path-cell {
+    -fx-background-color: #eef8f5;
+    -fx-border-color: #8ab6aa;
+    -fx-border-width: 2px;
+}
+
+.start-cell {
+    -fx-background-color: #ffe2e2;
+    -fx-border-color: #ce3e3e;
+}
+
+.goal-cell {
+    -fx-background-color: #e4f6d8;
+    -fx-border-color: #3f8f2d;
+}
+
+.active-cell {
+    -fx-border-color: #0b4f6c;
+    -fx-border-width: 3px;
+}
+
+.player-token {
+    -fx-stroke: #1e293b;
+    -fx-stroke-width: 1.4;
+}
+
+.player-one-token {
+    -fx-fill: #2a78b8;
+}
+
+.player-two-token {
+    -fx-fill: #d3ab1a;
+}
+
+.primary-button {
+    -fx-font-family: "Avenir Next";
+    -fx-font-size: 15px;
+    -fx-font-weight: 700;
+    -fx-background-color: #0f766e;
+    -fx-text-fill: white;
+    -fx-padding: 10 20 10 20;
+    -fx-background-radius: 10px;
+}
+
+.secondary-button {
+    -fx-font-family: "Avenir Next";
+    -fx-font-size: 15px;
+    -fx-font-weight: 700;
+    -fx-background-color: #dce8e5;
+    -fx-text-fill: #163b35;
+    -fx-padding: 10 20 10 20;
+    -fx-background-radius: 10px;
+}
+
+.button:disabled {
+    -fx-opacity: 0.45;
+}
+
+.info-label {
+    -fx-font-family: "Avenir Next";
+    -fx-font-size: 18px;
+    -fx-font-weight: 650;
+    -fx-text-fill: #163b35;
+}
+
+.status-label {
+    -fx-font-family: "Avenir Next";
+    -fx-font-size: 17px;
+    -fx-text-fill: #1f2937;
+    -fx-background-color: rgba(255, 255, 255, 0.8);
+    -fx-background-radius: 10px;
+    -fx-border-color: #9bb8b2;
+    -fx-border-radius: 10px;
+    -fx-padding: 10px;
+    -fx-alignment: center;
+}
